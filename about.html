@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Clipmint — Free, Private YouTube Creator Tools</title>
+  <meta name="description" content="About Clipmint: free, privacy-first browser tools for YouTube creators, how the tools work, and why nothing you upload or paste leaves your device.">
+  <link rel="canonical" href="https://wooswoos0126-cyber.github.io/clipmint/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Clipmint">
+  <meta property="og:title" content="About Clipmint — Free, Private YouTube Creator Tools">
+  <meta property="og:description" content="Four free browser tools for YouTube creators: thumbnail preview, Shorts captions, title checker and RPM estimator. No sign-up, no uploads, no tracking.">
+  <meta property="og:url" content="https://wooswoos0126-cyber.github.io/clipmint/about.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>(function(){try{var t=localStorage.getItem('clipmint-theme');if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Clipmint",
+    "url": "https://wooswoos0126-cyber.github.io/clipmint/about.html",
+    "isPartOf": { "@type": "WebSite", "name": "Clipmint", "url": "https://wooswoos0126-cyber.github.io/clipmint/" },
+    "about": {
+      "@type": "WebApplication",
+      "name": "Clipmint",
+      "url": "https://wooswoos0126-cyber.github.io/clipmint/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (browser-based)",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Clipmint home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7-11-7z" fill="currentColor"/></svg></span>
+        <span>Clipmint</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="thumbnail-preview.html">Thumbnail Preview</a>
+        <a href="shorts-caption-formatter.html">Shorts Captions</a>
+        <a href="title-checker.html">Title Checker</a>
+        <a href="rpm-calculator.html">RPM Calculator</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-head">
+        <p class="eyebrow">About</p>
+        <h1>About Clipmint</h1>
+        <p class="lead">Clipmint is a small, independent collection of free browser tools for YouTube creators. No account, no uploads, no tracking — just four fast utilities for the checks creators make before every upload.</p>
+      </div>
+
+      <div class="legal">
+        <h2>What Clipmint does</h2>
+        <p>The site has four tools, each focused on one decision you make while producing a video:</p>
+        <ul>
+          <li><a href="thumbnail-preview.html">Thumbnail Preview &amp; Contrast Checker</a> — see a thumbnail in desktop and mobile home feeds and search results, check its resolution, aspect ratio, file size and title truncation, and get a canvas-measured brightness and contrast read-out.</li>
+          <li><a href="shorts-caption-formatter.html">Shorts Script &amp; Caption Formatter</a> — turn a script into length estimates at 130, 150 or 170 words per minute, pull out the first 1.5-second hook, wrap caption blocks to 18–28 characters, timestamp them and export a standard <code>.srt</code> file.</li>
+          <li><a href="title-checker.html">Title &amp; Hook Checker</a> — a transparent 100-point checklist score, truncation previews for mobile and desktop, and concrete fixes.</li>
+          <li><a href="rpm-calculator.html">RPM &amp; Revenue Estimator</a> — estimated daily, monthly and yearly income ranges for long-form and Shorts, by niche, with the YouTube Partner Program thresholds listed alongside.</li>
+        </ul>
+
+        <h2>How the tools are built</h2>
+        <p>Clipmint is a static website: plain HTML, CSS and JavaScript with no backend server, no database and no third-party scripts. That has practical consequences you can rely on:</p>
+        <ul>
+          <li><strong>Your files stay with you.</strong> A thumbnail is decoded and measured inside your browser with the canvas API. Scripts and titles are computed in JavaScript and never sent anywhere.</li>
+          <li><strong>It's fast.</strong> Pages are small, use system fonts, and load in a blink even on a phone connection.</li>
+          <li><strong>Nothing to sign into.</strong> There is no account system, no paywall, no usage limit and no watermark.</li>
+        </ul>
+
+        <h2>What the numbers mean — and don't mean</h2>
+        <p>Every score and figure on Clipmint is a <strong>heuristic or an estimate</strong>, and the interface says so where it matters. The title score is a rule-based checklist, not a YouTube ranking signal. The contrast figures are straightforward pixel measurements, not a professional design review. The RPM ranges are estimates assembled from publicly reported creator payout ranges; your real earnings depend on your audience's country, your niche, the season and the ad formats your videos can show. None of the tools connect to your YouTube account or can see your actual analytics.</p>
+
+        <h2>How Clipmint stays free</h2>
+        <p>Clipmint is free to use. To cover hosting costs, the site plans to display ads (Google AdSense) in the future. Ads never change what a tool calculates, and the tools themselves do not depend on ad scripts to work. See the <a href="privacy.html">Privacy Policy</a> for how cookies and advertising are handled.</p>
+
+        <h2>Independence</h2>
+        <p>Clipmint is not affiliated with, endorsed by, or sponsored by YouTube, Google LLC or any other platform. “YouTube” and “YouTube Shorts” are trademarks of Google LLC and are used here only to describe what the tools are for.</p>
+
+        <h2>Contact</h2>
+        <p>Questions, bug reports, corrections or feature ideas are welcome at <a href="mailto:wooswoos0126@gmail.com">wooswoos0126@gmail.com</a>, or through the <a href="contact.html">contact page</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Clipmint home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7-11-7z" fill="currentColor"/></svg></span>
+          <span>Clipmint</span>
+        </a>
+        <p>Free, private browser tools for YouTube creators — thumbnail previews, Shorts captions, title scoring and revenue math. Nothing you paste or upload leaves your device.</p>
+      </div>
+      <nav class="footer-col" aria-label="Tools">
+        <h4>Tools</h4>
+        <a href="thumbnail-preview.html">Thumbnail Preview &amp; Contrast</a>
+        <a href="shorts-caption-formatter.html">Shorts Script &amp; Caption Formatter</a>
+        <a href="title-checker.html">Title &amp; Hook Checker</a>
+        <a href="rpm-calculator.html">RPM &amp; Revenue Estimator</a>
+      </nav>
+      <nav class="footer-col" aria-label="Site">
+        <h4>Site</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Clipmint. Free tools, no sign-up, no tracking. Not affiliated with YouTube or Google LLC; “YouTube” is a trademark of Google LLC.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

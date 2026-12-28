@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wooswoos0126-cyber.github.io/clipmint/sitemap.xml
